@@ -22,4 +22,4 @@ Don't worry about the errors on the right panel. As we add the meta-data the err
 
 4. Add "paths" and add a name for your path, add the operation (e.g. Get, Post, etc.), then add the "parameter" snippet. Add values for the snippet elements. Again, the auto-suggestion functionality is available either by pressing Ctrl-Space (to get all the suggestions) or start typing (to get the matched suggestions). 
 
-4.1. If you want to add more paths, we recommend that you add it on top of the your last path, closest to the "paths" element. This way, you can follow the correct indentation much easier. 
+ **Note:** If you want to add more paths, we recommend that you add it on top of your last path, closest to the "paths" element. This makes it much easier to follow the correct indentation. 
