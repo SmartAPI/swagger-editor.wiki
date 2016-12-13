@@ -4,5 +4,11 @@ The profiler, available at http://smart-api.info/profiler, can be used independe
 
 Add _**responseDataType**_ meta-data under the response. **Press Ctrl-Spcace, then release and hit return**. The profiler opens in the right panel. Review the automatic annotations and add manual annotations (if needed) and click the submit button. 
 
+[[wiki_images/f11.jpg]]
 
+[[wiki_images/f12.jpg]]
+
+[[wiki_images/f13.jpg]]
 The annotated data is added to the editor as the value of the _**responseDataType**_
+
+[[wiki_images/f14.jpg]]
