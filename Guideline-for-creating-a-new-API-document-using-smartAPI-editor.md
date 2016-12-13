@@ -7,7 +7,8 @@ a) The Swagger API document is in **YAML** notation, which is sensitive to inden
 
 b) The auto-suggestion functionality is available for both the meta-data fields and values. To get the list of suggestions available for the position you're cursor is currently at, either press _**Ctrl-Space**_ (to get all the suggestions) or **start typing** (to get the matched suggestions). 
 
-We are ready to start: 
+### We are ready to start: 
+
 1. Open **File** menu and choose **New**. This is a guide to get you started quickly and generate your API metadata.
 Don't worry about the errors on the right panel. As we add the meta-data the errors will be resolved. 
 
