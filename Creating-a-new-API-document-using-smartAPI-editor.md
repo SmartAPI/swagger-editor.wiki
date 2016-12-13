@@ -15,7 +15,7 @@ Don't worry about the errors on the right panel. As we add the meta-data the err
 2. Follow the instructions and be cautious about your cursor position, since **YAML** is  sensitive to indentation. 
 
  2.1. insert 'info' block to add general information about your API. To do this either press Ctrl-Space to get a list of possible meta-data for that position or start typing "info". Select "info" from the list and you will see that a snippet is inserted to the editor. Add values for the snippet elements (e.g. Version, Title). 
-![Figure 1](https://github.com/BinaryStars/swagger-editor/blob/master/images/wiki/f1.tiff)
+[[images/wiki/f1.tiff]]
 ![Figure 2](https://github.com/BinaryStars/swagger-editor/blob/master/images/wiki/f2.tiff)
  2.2. add "contact" under the info as instructed. Contact snippet is inserted. Add the values (e.g. responsibleOrganization, etc.)
 ![Figure 3](https://github.com/BinaryStars/swagger-editor/blob/master/images/wiki/f3.tiff)
