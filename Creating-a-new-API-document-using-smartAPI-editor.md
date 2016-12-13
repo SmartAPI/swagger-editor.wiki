@@ -9,7 +9,7 @@ b) The auto-suggestion functionality is available for both the meta-data fields 
 
 ### You are ready to start: 
 
-1. Open **File** menu and choose **New**. This is a guide to get you started quickly and generate your API metadata.
+1.  Open **File** menu and choose **New**. This is a guide to get you started quickly and generate your API metadata.
 Don't worry about the errors on the right panel. As we add the meta-data the errors will be resolved. 
 
 2. Follow the instructions and be cautious about your cursor position, since **YAML** is  sensitive to indentation. 
