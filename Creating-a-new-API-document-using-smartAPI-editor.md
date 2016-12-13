@@ -26,11 +26,11 @@ Don't worry about the errors on the right panel. As we add the meta-data the err
 
 [[wiki_images/f4.jpg]]
 
-3. Add other meta-data (e.g. schemes, basePath, host) as instructed.
+3.  Add other meta-data (e.g. schemes, basePath, host) as instructed.
 
 [[wiki_images/f5.jpg]]
 
-4. Add "paths" and add a name for your path, add the operation (e.g. Get, Post, etc.), then add the "parameter" snippet. Add values for the snippet elements. Again, the auto-suggestion functionality is available either by pressing Ctrl-Space (to get all the suggestions) or start typing (to get the matched suggestions).
+4.  Add "paths" and add a name for your path, add the operation (e.g. Get, Post, etc.), then add the "parameter" snippet. Add values for the snippet elements. Again, the auto-suggestion functionality is available either by pressing Ctrl-Space (to get all the suggestions) or start typing (to get the matched suggestions).
  
 [[wiki_images/f6.jpg]]
 
