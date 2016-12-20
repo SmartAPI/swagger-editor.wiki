@@ -1,6 +1,8 @@
 ## Welcome to the swagger-editor wiki!
 Want to create a swagger document for your API for the first time? Go to the [editor](http://smart-api.info/editor/) and Follow these steps and/or watch Our [live demo](https://www.youtube.com/watch?v=EQpUEiOu1ng&t=31s)!
 
+Once you are done, Please take a quick [survey](https://github.com/WebsmartAPI/swagger-editor/wiki/Saving-and-Retrieving--API-documents)! 
+
 ### Some notes before you start:
 
 a) The Swagger API document is in **YAML** notation, which is sensitive to indentation. So, it is important where your cursor is currently at, and where you insert the meta-data fields and values. Please follow our guidelines and you will be fine! 
@@ -43,3 +45,5 @@ Don't worry about the errors on the right panel. As we add the meta-data the err
 [[wiki_images/f10.jpg]]
 
  **Note:** If you want to add more paths, we recommend that you add it on top of your last path, closest to the "paths" element. This makes it much easier to follow the correct indentation. 
+
+Want to save your document to our registry? Please follow the instructions here 
