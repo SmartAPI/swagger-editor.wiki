@@ -46,4 +46,4 @@ Don't worry about the errors on the right panel. As we add the meta-data the err
 
  **Note:** If you want to add more paths, we recommend that you add it on top of your last path, closest to the "paths" element. This makes it much easier to follow the correct indentation. 
 
-Want to save your document to our registry? Please follow the instructions here 
+Want to save your document to our registry? Please follow the instructions [here](https://github.com/WebsmartAPI/swagger-editor/wiki/Saving-and-Retrieving--API-documents) 
