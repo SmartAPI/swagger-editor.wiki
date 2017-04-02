@@ -22,5 +22,5 @@ If you have annotated the *parameterValueType* and *responseDataType*, the annot
 
 [Learn how to annotate responseDataType!](https://github.com/WebsmartAPI/swagger-editor/wiki/Annotating-API--responses)
 
-[[wiki_images/f23.png]]
+[[wiki_images/f23.jpg]]
 
