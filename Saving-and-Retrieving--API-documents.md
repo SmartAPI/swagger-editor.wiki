@@ -17,7 +17,7 @@ The [smartAPI registry](http://smart-api.info/registry/) is searchable. You can 
 [[wiki_images/openInEditor.png]]
 
 If you have annotated the *parameterValueType* and *responseDataType*, the annotations will show up in the registry.
-[Learn how to annotate parameterValueType!](
+[Learn how to annotate parameterValueType!](https://github.com/WebsmartAPI/swagger-editor/wiki/Annotating-API--responses)
 Learn how to annotate responseDataType!
 
 [[wiki_images/f20.png]]
