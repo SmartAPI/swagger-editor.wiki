@@ -8,7 +8,7 @@ In order to save your API document in [smartAPI registry](http://smart-api.info/
 [[wiki_images/save.png]]
 
 * Now you will be able to view your API document in [smartAPI registry](http://smart-api.info/registry/).
-[[wiki_images/save.png]]
+[[wiki_images/registry.png]]
 
 The [smartAPI registry](http://smart-api.info/registry/) is searchable. You can find APIs and open them in the editor.
 [[wiki_images/openInEditor.png]]
