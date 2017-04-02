@@ -1,4 +1,4 @@
-The smartAPI profiler, is a service which gets your web service signature to automatically annotate if a matching resource is found in Identifiers.org, otherwise possible matches based on comparing a sample value for that keypaths with regex patterns are suggested. If no match, you are able to enter your own resource name or select from list of all resources from Identifiers.org in dropdown. You can also get more details about the selected resource by clicking the info icon. 
+The [smartAPI profiler](http://smart-api.info/profiler/), is a service which gets your web service signature to automatically annotate if a matching resource is found in Identifiers.org, otherwise possible matches based on comparing a sample value for that keypaths with regex patterns are suggested. If no match, you are able to enter your own resource name or select from list of all resources from Identifiers.org in dropdown. You can also get more details about the selected resource by clicking the info icon. 
 
 We have integrated the profiler, available at http://smart-api.info/profiler within the editor, to annotate the operation response data.
 
