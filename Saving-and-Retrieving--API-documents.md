@@ -6,15 +6,15 @@ In order to save your API document in [smartAPI registry](http://smart-api.info/
 
 Click Save button on top of the editor. If you get the "API Saved!" your API is saved in the registry.
 
-[[wiki_images/20.png]]
+[[wiki_images/f20.png]]
 
 Now you will be able to view your API document in [smartAPI registry](http://smart-api.info/registry/).
 
-[[wiki_images/21.png]]
+[[wiki_images/f21.png]]
 
 The [smartAPI registry](http://smart-api.info/registry/) is searchable. You can find APIs and open them in the editor.
 
-[[wiki_images/22.png]]
+[[wiki_images/f22.png]]
 
 If you have annotated the *parameterValueType* and *responseDataType*, the annotations will show up in the registry.
 
