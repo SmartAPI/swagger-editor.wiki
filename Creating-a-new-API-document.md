@@ -1,7 +1,7 @@
 
 Want to create a smartAPI swagger document for your API for the first time? Go to the [editor](http://smart-api.info/editor/) and Follow these steps and/or watch Our [live demo](https://www.youtube.com/watch?v=EQpUEiOu1ng&t=31s)!
 
-Once you are done, Please take a quick [survey](https://github.com/WebsmartAPI/swagger-editor/wiki/Saving-and-Retrieving--API-documents)! 
+Once you are done, Please take a quick [survey](https://goo.gl/forms/126GthVdDbG2mszH2)! 
 
 ### Some notes before you start:
 
